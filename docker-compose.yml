@@ -8,3 +8,8 @@ services:
     build:
       context: ./nodelsps
     image: local-nodelsps:latest
+
+  gopls:
+    build:
+      context: ./gopls
+    image: local-gopls:latest
