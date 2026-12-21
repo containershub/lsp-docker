@@ -13,3 +13,8 @@ services:
     build:
       context: ./gopls
     image: local-gopls:latest
+  
+  basedpyright:
+    build:
+      context: ./basedpyright
+    image: local-basedpyright:latest
